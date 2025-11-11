@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme {
+  --color-bg: white;
+  --color-text: black;
+}
+
+/* 🔥 Dark mode ko class based banane ke liye */
+@variant dark (&:is(.dark *));
